@@ -9,7 +9,7 @@ Bootstrap: Libreria de iconos para servicios y secciones destacadas
 
 Estructura del Sitio: El proyecto incluye las 10 secciones requeridas en la pauta:
 Navbar: Menú fijo con boton destacado de reserva.
-Hero/Carousel: Galeria principal con 3 imagenes y texto superpuesto.
+Carousel: Galeria principal con 3 imagenes y texto superpuesto.
 Habitaciones: Sección con 4 habitaciones usando Cards detalladas.
 Servicios: Lista de servicios con iconos descriptivos.
 Galeria: Grid de imágenes con efectos visuales de hover.
