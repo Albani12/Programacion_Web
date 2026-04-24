@@ -1,10 +1,10 @@
 Sitio Web Hotel BIOTALCA
 Este proyecto consiste en el desarrollo de una página web para el Hotel BIOTALCA, diseñada como parte del módulo de Programación Web. El sitio aplica conceptos de estructura de HTML5 y personalización mediante CSS.
 
-Tecnologias y Requisitos Tecnicos
+Requisitos aplicados
 HTML5: Uso de etiquetas semanticas para una estructura correcta.
-Bootstrap: Implementacion de Grid, Navbar fija, Cards, Modales y Carousel.
-CSS Personalizado: Estilos propios para mejorar la visual y añadir interactividad.
+Bootstrap: Implementacion de Grid, Navbar fija, Cards, Modal, Carousel y Formularios.
+CSS: Estilos para mejorar la parte visual y añadir interactividad.
 Bootstrap: Libreria de iconos para servicios y secciones destacadas
 
 Estructura del Sitio: El proyecto incluye las 10 secciones requeridas en la pauta:
